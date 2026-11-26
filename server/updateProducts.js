@@ -13,7 +13,8 @@ const updateProducts = async () => {
 
             await Item.collection.updateOne(
     { _id: _id },
-    { $set: data }
+    { $set: data },
+    { upsert: true }
 );
         }
 

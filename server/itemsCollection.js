@@ -1355,6 +1355,474 @@ const itemsCollection = [
         "createdAt": "2022-08-29T14:28:06.542Z",
         "updatedAt": "2022-08-29T14:28:06.542Z",
         "__v": 0
-    }
+    },
+
+    {
+        "_id": "630b7c690dd4ac34455cb262",
+        "name": "Adidas",
+        "category": "men",
+        "color": "black",
+        "type": "shoes",
+        "subcategories": ["footwear", "sportswear"],
+        "description": "Sports shoes",
+        "price": 1249,
+        "size": [
+            "36",
+            "38",
+            "40"
+        ],
+        "highlights": [
+            "black",
+            
+            "Medusa-head-motif"
+        ],
+        "image": [
+            {
+                "fieldname": "images",
+                "originalname": "adidas-1.png",
+                "encoding": "7bit",
+                "mimetype": "image/png",
+                "destination": "./public/men",
+                "filename": "images-1661697129697.png",
+                "path": "public\\men\\images-1661697129697.png",
+                "size": 48662
+            },
+            {
+                "fieldname": "images",
+                "originalname": "adidas-2.png",
+                "encoding": "7bit",
+                "mimetype": "image/png",
+                "destination": "./public/men",
+                "filename": "images-1661697129774.png",
+                "path": "public\\men\\images-1661697129774.png",
+                "size": 36702
+            },
+            {
+                "fieldname": "images",
+                "originalname": "adidas-3.png",
+                "encoding": "7bit",
+                "mimetype": "image/png",
+                "destination": "./public/men",
+                "filename": "images-1661697129795.png",
+                "path": "public\\men\\images-1661697129795.png",
+                "size": 34354
+            },
+            
+        ],
+        "createdAt": "2022-08-28T14:32:09.906Z",
+        "updatedAt": "2022-08-28T14:32:09.906Z",
+        "__v": 0
+    },
+
+{
+    _id: "6927f4a8c31d5e6b9a204817",
+    name: "Golden Women's Watch",
+    category: "women",
+    color: "gold",
+    type: "watch",
+    subcategories: ["watch"],
+    description: "Elegant golden watch for women",
+    price: 2499,
+    size: ["Free Size"],
+    highlights: [
+        "Elegant golden dial",
+        "Premium metallic strap",
+        "Stylish and lightweight design",
+        "Suitable for casual and formal occasions"
+    ],
+    detail: "A stylish golden women's watch featuring an elegant dial and a premium metallic strap. Its timeless design makes it suitable for everyday wear as well as special occasions.",
+    image: [
+        {
+            fieldname: "images",
+            originalname: "golden-watch-1.png",
+            encoding: "7bit",
+            mimetype: "image/png",
+            destination: "./public/women",
+            filename: "golden-watch-1.png",
+            path: "public\\women\\golden-watch-1.png",
+            size: 50000
+        },
+        {
+            fieldname: "images",
+            originalname: "golden-watch-2.png",
+            encoding: "7bit",
+            mimetype: "image/png",
+            destination: "./public/women",
+            filename: "golden-watch-2.png",
+            path: "public\\women\\golden-watch-2.png",
+            size: 50000
+        },
+        {
+            fieldname: "images",
+            originalname: "golden-watch-3.png",
+            encoding: "7bit",
+            mimetype: "image/png",
+            destination: "./public/women",
+            filename: "golden-watch-3.png",
+            path: "public\\women\\golden-watch-3.png",
+            size: 50000
+        }
+    ]
+},
+{
+    _id: "6928a5f3c71e4b9d2f608431",
+    name: "Parada",
+    category: "women",
+    color: "brown",
+    type: "bag",
+    subcategories: ["handbags"],
+    description: "Brown shoulder bag",
+    price: 1799,
+    size: ["Free Size"],
+    highlights: [
+        "Rich brown color",
+        "Elegant minimal design",
+        "Adjustable shoulder strap",
+        "Gold-tone buckle detail",
+        "Spacious main compartment"
+    ],
+    detail: "A stylish brown shoulder bag featuring a smooth finish, an adjustable shoulder strap and a gold-tone buckle. Its versatile design makes it suitable for everyday use, shopping and casual outings.",
+    image: [
+        {
+            fieldname: "images",
+            originalname: "brown-shoulder-bag-1.jpg",
+            encoding: "7bit",
+            mimetype: "image/jpeg",
+            destination: "./public/women",
+            filename: "brown-shoulder-bag-1.jpg",
+            path: "public\\women\\brown-shoulder-bag-1.jpg",
+            size: 81033
+        },
+         {
+            fieldname: "images",
+            originalname: "brown-shoulder-bag-2.jpg",
+            encoding: "7bit",
+            mimetype: "image/jpeg",
+            destination: "./public/women",
+            filename: "brown-shoulder-bag-2.jpg",
+            path: "public\\women\\brown-shoulder-bag-2.jpg",
+            size: 81033
+        },
+         {
+            fieldname: "images",
+            originalname: "brown-shoulder-bag-3.jpg",
+            encoding: "7bit",
+            mimetype: "image/jpeg",
+            destination: "./public/women",
+            filename: "brown-shoulder-bag-3.jpg",
+            path: "public\\women\\brown-shoulder-bag-3.jpg",
+            size: 81033
+        }
+    ]
+},
+{
+    _id: "6928b7c4e31f5a9d2c704816",
+    name: "Eva",
+    category: "women",
+    color: "rose gold",
+    type: "necklace",
+    subcategories: ["jewellery"],
+    description: "Rose gold heart pendant necklace",
+    price: 899,
+    size: ["Free Size"],
+    highlights: [
+        "Rose gold finish",
+        "Heart-shaped pendant",
+        "Delicate chain design",
+        "Minimal and elegant style",
+        "Suitable for everyday wear and special occasions"
+    ],
+    detail: "A delicate rose gold necklace featuring a beautiful heart-shaped pendant. Its minimal and elegant design makes it perfect for everyday styling as well as special occasions.",
+    image: [
+        {
+            fieldname: "images",
+            originalname: "necklace-1.jpg",
+            encoding: "7bit",
+            mimetype: "image/jpeg",
+            destination: "./public/women",
+            filename: "necklace-1.jpg",
+            path: "public\\women\\necklace-1.jpg",
+            size: 134460
+        },
+         {
+            fieldname: "images",
+            originalname: "necklace-2.jpg",
+            encoding: "7bit",
+            mimetype: "image/jpeg",
+            destination: "./public/women",
+            filename: "necklace-2.jpg",
+            path: "public\\women\\necklace-2.jpg",
+            size: 134460
+        },
+         {
+            fieldname: "images",
+            originalname: "necklace-3.jpg",
+            encoding: "7bit",
+            mimetype: "image/jpeg",
+            destination: "./public/women",
+            filename: "necklace-3.jpg",
+            path: "public\\women\\necklace-3.jpg",
+            size: 134460
+        }
+    ]
+},
+{
+    _id: "6928c9e5a41f7b3d6e205918",
+    name: "Eva",
+    category: "women",
+    color: "silver",
+    type: "earrings",
+    subcategories: ["jewellery"],
+    description: "Oxidised silver jhumka",
+    price: 699,
+    size: ["Free Size"],
+    highlights: [
+        "Oxidised silver finish",
+        "Traditional jhumka design",
+        "Decorative hoop detailing",
+        "Intricate engraved patterns",
+        "Perfect for ethnic and festive outfits"
+    ],
+    detail: "Beautiful oxidised silver earrings featuring a traditional jhumka design with decorative hoop detailing and intricate patterns. These statement earrings add a traditional touch to ethnic and festive outfits.",
+    image: [
+        {
+            fieldname: "images",
+            originalname: "jhumka-1.jpg",
+            encoding: "7bit",
+            mimetype: "image/jpeg",
+            destination: "./public/women",
+            filename: "jhumka-1.jpg",
+            path: "public\\women\\jhumka-1.jpg",
+            size: 117537
+        },
+        {
+            fieldname: "images",
+            originalname: "jhumka-2.jpg",
+            encoding: "7bit",
+            mimetype: "image/jpeg",
+            destination: "./public/women",
+            filename: "jhumka-2.jpg",
+            path: "public\\women\\jhumka-2.jpg",
+            size: 50000
+        },
+        {
+            fieldname: "images",
+            originalname: "jhumka-3.jpg",
+            encoding: "7bit",
+            mimetype: "image/jpeg",
+            destination: "./public/women",
+            filename: "jhumka-3.jpg",
+            path: "public\\women\\jhumka-3.jpg",
+            size: 50000
+        }
+    ]
+},
+{
+    _id: "6929d4a7b81e5c3f6a204912",
+    name: "Haze",
+    category: "women",
+    color: "beige",
+    type: "suit",
+    subcategories: ["workwear"],
+    description: "Formal blazer set",
+    price: 3499,
+    size: ["S", "M", "L", "XL"],
+    highlights: [
+        "Elegant beige color",
+        "Tailored blazer design",
+        "Matching wide-leg trousers",
+        "Classic button closure",
+        "Perfect for office and formal occasions"
+    ],
+    detail: "A sophisticated beige formal pantsuit featuring a tailored blazer with a structured silhouette and matching wide-leg trousers. Its minimal and elegant design makes it ideal for office wear, business meetings and formal occasions.",
+    image: [
+        {
+            fieldname: "images",
+            originalname: "suit-1.jpg",
+            encoding: "7bit",
+            mimetype: "image/jpeg",
+            destination: "./public/women",
+            filename: "suit-1.jpg",
+            path: "public\\women\\suit-1.jpg",
+            size: 47683
+        },
+        {
+            fieldname: "images",
+            originalname: "suit-2.jpg",
+            encoding: "7bit",
+            mimetype: "image/jpeg",
+            destination: "./public/women",
+            filename: "suit-2.jpg",
+            path: "public\\women\\suit-2.jpg",
+            size: 50000
+        },
+        {
+            fieldname: "images",
+            originalname: "suit-3.jpg",
+            encoding: "7bit",
+            mimetype: "image/jpeg",
+            destination: "./public/women",
+            filename: "suit-3.jpg",
+            path: "public\\women\\suit-3.jpg",
+            size: 50000
+        }
+    ]
+},
+{
+    _id: "6929e8b4c31f7a5d2e604819",
+    name: "Classic White Formal Shirt",
+    category: "men",
+    color: "white",
+    type: "shirt",
+    subcategories: ["workwear"],
+    description: "Classic white formal shirt for men",
+    price: 1299,
+    size: ["S", "M", "L", "XL", "XXL"],
+    highlights: [
+        "Classic white color",
+        "Full sleeve design",
+        "Button-down front closure",
+        "Smart formal fit",
+        "Suitable for office and business meetings"
+    ],
+    detail: "A classic white formal shirt featuring a clean button-down design and a smart silhouette. Its versatile style makes it suitable for office wear, business meetings and formal occasions.",
+    image: [
+        {
+            fieldname: "images",
+            originalname: "formal-shirt-1.jpg",
+            encoding: "7bit",
+            mimetype: "image/jpeg",
+            destination: "./public/men",
+            filename: "formal-shirt-1.jpg",
+            path: "public\\men\\formal-shirt-1.jpg",
+            size: 38545
+        },
+        {
+            fieldname: "images",
+            originalname: "formal-shirt-2.jpg",
+            encoding: "7bit",
+            mimetype: "image/jpeg",
+            destination: "./public/men",
+            filename: "formal-shirt-2.jpg",
+            path: "public\\men\\formal-shirt-2.jpg",
+            size: 50000
+        },
+        {
+            fieldname: "images",
+            originalname: "formal-shirt-3.jpg",
+            encoding: "7bit",
+            mimetype: "image/jpeg",
+            destination: "./public/men",
+            filename: "formal-shirt-3.jpg",
+            path: "public\\men\\formal-shirt-3.jpg",
+            size: 50000
+        }
+    ]
+},
+{
+    _id: "6929f6c8a31e5d7b2f804619",
+    name: "Adidas",
+    category: "men",
+    color: "black",
+    type: "jacket",
+    subcategories: ["sportswear"],
+    description: "Zip-up track jacket",
+    price: 1899,
+    size: ["S", "M", "L", "XL", "XXL"],
+    highlights: [
+        "Black and grey color combination",
+        "Full front zipper closure",
+        "High-neck collar",
+        "Elasticated cuffs and hem",
+        "Lightweight sporty design",
+        "Suitable for workouts and casual wear"
+    ],
+    detail: "A stylish black and grey sports track jacket featuring a full front zipper, high-neck collar and contrast panel detailing. Its sporty design makes it suitable for workouts, outdoor activities and everyday casual wear.",
+    image: [
+        {
+            fieldname: "images",
+            originalname: "jacket-1.jpg",
+            encoding: "7bit",
+            mimetype: "image/jpeg",
+            destination: "./public/men",
+            filename: "jacket-1.jpg",
+            path: "public\\men\\jacket-1.jpg",
+            size: 129225
+        },
+        {
+            fieldname: "images",
+            originalname: "jacket-2.jpg",
+            encoding: "7bit",
+            mimetype: "image/jpeg",
+            destination: "./public/men",
+            filename: "jacket-2.jpg",
+            path: "public\\men\\jacket-2.jpg",
+            size: 0
+        },
+        {
+            fieldname: "images",
+            originalname: "jacket-3.jpg",
+            encoding: "7bit",
+            mimetype: "image/jpeg",
+            destination: "./public/men",
+            filename: "jacket-3.jpg",
+            path: "public\\men\\jacket-3.jpg",
+            size: 0
+        }
+    ]
+},
+{
+    _id: "692a1f8c3d7e5b9a2c604817",
+    name: "Titan",
+    category: "men",
+    color: "silver",
+    type: "watch",
+    subcategories: ["watch"],
+    description: "Premium silver men's watch",
+    price: 3299,
+    size: ["Free Size"],
+    highlights: [
+        "Elegant blue dial",
+        "Premium silver stainless steel strap",
+        "Roman numeral hour markers",
+        "Chronograph-style dial design",
+        "Polished metallic finish",
+        "Suitable for formal and casual occasions"
+    ],
+    detail: "A sophisticated men's wristwatch featuring a deep blue dial, elegant Roman numeral markers and a polished silver stainless steel bracelet. Its classic chronograph-inspired design makes it suitable for both formal and everyday wear.",
+    image: [
+        {
+            fieldname: "images",
+            originalname: "silver-watch-1.jpg",
+            encoding: "7bit",
+            mimetype: "image/jpeg",
+            destination: "./public/men",
+            filename: "silver-watch-1.jpg",
+            path: "public\\men\\silver-watch-1.jpg",
+            size: 108359
+        },
+        {
+            fieldname: "images",
+            originalname: "silver-watch-2.jpg",
+            encoding: "7bit",
+            mimetype: "image/jpeg",
+            destination: "./public/men",
+            filename: "silver-watch-2.jpg",
+            path: "public\\men\\silver-watch-2.jpg",
+            size: 0
+        },
+        {
+            fieldname: "images",
+            originalname: "silver-watch-3.jpg",
+            encoding: "7bit",
+            mimetype: "image/jpeg",
+            destination: "./public/men",
+            filename: "silver-watch-3.jpg",
+            path: "public\\men\\silver-watch-3.jpg",
+            size: 0
+        }
+    ]
+}
+
 ]
 module.exports = itemsCollection;
